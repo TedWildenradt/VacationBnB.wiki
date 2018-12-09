@@ -9,6 +9,7 @@ column name     | data type | details
 `lname`           | string	  | not null
 `create_at`       | datetime	| not null
 `updated_at`      | datetime  | not null
+`image_url`       | string    | default
 ---
 
 
