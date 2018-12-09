@@ -1,8 +1,8 @@
-Frontend Routes and Components
-Root
-* App
-* ( Main Component Here )
-* Footer
+Frontend Routes and Components 
+* Root
+    * App
+        * ( Main Component Here )
+    * Footer
 
 Rendered between App and Footer
 * /
