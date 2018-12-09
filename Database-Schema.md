@@ -20,7 +20,6 @@ column name     | data type | details
 `rating`        | string    | not null
 `user_id`       | string    | not null, indexed
 `body`          | string    | not null
-`lname`         | string	  | not null
 `create_at`     | datetime	| not null
 `updated_at`    | datetime  | not null
 ---
