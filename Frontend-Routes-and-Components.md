@@ -11,4 +11,18 @@ Rendered between App and Footer
     * SessionForm
 * /signup
     * SessionForm
-* 
+* /listings
+    * HomeIndex
+        * HomeIndexItem
+        * Map
+* /homes/new
+    * HomeForm
+* /homes/:homeId
+    * HomeShow
+        * Booking
+        * Map
+        * Reviews
+            * ReviewItem
+* /homes/:homeId/edit
+    * HomeForm
+
