@@ -11,7 +11,7 @@ Rendered between App and Footer
     * SessionForm
 * /signup
     * SessionForm
-* /listings
+* /homes
     * HomeIndex
         * HomeIndexItem
         * Map
