@@ -57,3 +57,11 @@ column name     | data type | details
 `create_at`     | datetime  | not null
 `updated_at`    | datetime  | not null
 ---
+
+## `photos`
+column name     | data type | details
+----------------|-----------|-----------------------
+`id`            | integer   | not null, primary key
+`home_id`       | string    | not null, indexed
+`image_url`     | string    | default
+---
