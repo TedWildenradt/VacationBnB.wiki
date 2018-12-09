@@ -25,4 +25,8 @@ Rendered between App and Footer
             * ReviewItem
 * /homes/:homeId/edit
     * HomeForm
+* /bookings
+    * BookingIndex
+        * BookingIndexItem
+        * BookingForm
 
