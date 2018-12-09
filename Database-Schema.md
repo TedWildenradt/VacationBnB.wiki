@@ -18,7 +18,7 @@ column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
 `home_id`       | string    | not null, indexed
-`rating`        | string    | not null
+`rating`        | integer   | not null
 `user_id`       | string    | not null, indexed
 `body`          | string    | not null
 `create_at`     | datetime	| not null
