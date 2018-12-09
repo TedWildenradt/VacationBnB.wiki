@@ -1,23 +1,29 @@
-# Users
+## HTML
+* GET / - StaticPagesController#Root
+
+***
+
+## API Endpoints
+### Users
 * POST /api/users - Signup new users
 
 ***
-# Session
+### Session
 * POST /api/session - login
 * DELETE /api/session - logout
 
 ***
-# Homes
+### Homes
 * GET /api/homes - return relevant homes
 * GET /api/homes/:id - return home
 
 ***
-# Reviews
+### Reviews
 * GET /api/reviews - get reviews
 * POST /api/homes/:id/reviews - post review by home
 
 ***
-# Bookings
+### Bookings
 * GET /api/bookings - return bookings
 * POST /api/homes/:id/bookings - book a home
 * PATCH /api/bookings/:id - edit a booking
