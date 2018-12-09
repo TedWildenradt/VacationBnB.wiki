@@ -92,30 +92,17 @@
         bedrooms: 3
       }
     }
-    userPhotos: {
-      23: {
-        id: 23,
-        userId: 11,
-        url: "23aws.com"
-        
-      }
-      31: {
-        id: 31,
-        userId: 35,
-        url: "35aws.com"
-      }
-    }
-    homePhotos: {
+    photos: {
       13: {
         id: 13,
         homeId: 1,
-        url: "1aws.com"
+        image_url: "1aws.com"
         
       }
       4: {
         id: 4,
         homeId: 2,
-        url: "2aws.com"
+        image_url: "2aws.com"
       }
     }
   },
