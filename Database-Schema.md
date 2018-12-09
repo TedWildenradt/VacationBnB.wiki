@@ -32,11 +32,11 @@ column name     | data type | details
 `home_id`       | string    | not null, indexed
 `num_guests`    | string    | not null
 `user_id`       | string    | not null, indexed
-`start`         | string    | not null
-`end`           | string	  | not null
-`create_at`     | datetime	| not null
+`start`         | datetime  | not null
+`end`           | datetime  | not null
+`create_at`     | datetime  | not null
 `updated_at`    | datetime  | not null
-`total_cost`    | datetime  | not null
+`total_cost`    | integewr  | not null
 ---
 
 ## `homes`
@@ -48,12 +48,12 @@ column name     | data type | details
 `price`         | string    | not null
 `city`          | string    | not null, indexed
 `state`         | string    | not null
-`zip`           | datetime  | not null
-`country`       | datetime  | not null
-`type`          | datetime  | not null
-`bed_count`     | datetime  | not null
-`bathrooms`     | datetime  | not null
-`bedrooms`      | datetime  | not null
+`zip`           | integer   | not null
+`country`       | string    | not null
+`type`          | string    | not null
+`bed_count`     | integer   | not null
+`bathrooms`     | integer   | not null
+`bedrooms`      | integer   | not null
 `create_at`     | datetime  | not null
 `updated_at`    | datetime  | not null
 ---
