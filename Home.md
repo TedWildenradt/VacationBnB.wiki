@@ -6,5 +6,4 @@ Welcome to the VacationBnB wiki!
 + [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-heirarchy)
-+ [Wireframes](wireframes)
+
