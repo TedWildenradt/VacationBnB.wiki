@@ -2,9 +2,9 @@ Welcome to the VacationBnB wiki!
 
 # VacationBnB Proposal
 
-+ [MVP List](mvp-list)
-+ [Schema](schema)
++ [MVP List](https://github.com/TedWildenradt/VacationBnB/wiki/MVP-List)
++ [Schema](https://github.com/TedWildenradt/VacationBnB/wiki/Database-Schema)
 + [Backend Routes](https://github.com/TedWildenradt/VacationBnB/wiki/Backend-Routes)
-+ [Frontend Routes](routes)
-+ [Sample State](sample-state)
++ [Frontend Routes](https://github.com/TedWildenradt/VacationBnB/wiki/Frontend-Routes-and-Components)
++ [Sample State](https://github.com/TedWildenradt/VacationBnB/wiki/Sample-State)
 
