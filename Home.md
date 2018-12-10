@@ -4,6 +4,7 @@ Welcome to the VacationBnB wiki!
 
 + [MVP List](mvp-list)
 + [Schema](schema)
-+ [Routes](routes)
++ [Backend Routes](https://github.com/TedWildenradt/VacationBnB/wiki/Backend-Routes)
++ [Frontend Routes](routes)
 + [Sample State](sample-state)
 
