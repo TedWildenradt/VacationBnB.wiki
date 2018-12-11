@@ -22,3 +22,5 @@ VacationBnB, an AirBnB clone, is an application for short-term rentals of local 
 * Logged in users will be able to leave reviews
 * Adequate styling. Smooth, bug-free navigation. Adequate and appropriate seeds to demonstrate the feature
 7. **Production README (12-21-18)**
+
+Note: all dates indicate the section will be completed by end of day that day.
