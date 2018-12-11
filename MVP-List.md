@@ -1,7 +1,7 @@
 # MVP List
 VacationBnB, an AirBnB clone, is an application for short-term rentals of local homes as an alternative traditional hotels.
 1. **Hosting on Heroku (12/11/18)**
-2. **New account creation, login, and guest/demo login (12/13/2018, 2 days)**
+2. **User Auth: New account creation, login, and guest/demo login (12/13/2018, 2 days)**
 * Users can sign up, sign in, log out
 * Users can use a demo login to try the site
 * Users can't use certain features without logging in (Making bookings or leaving reviews)
@@ -15,3 +15,4 @@ VacationBnB, an AirBnB clone, is an application for short-term rentals of local 
 6. **Reviews (12/20/18)**
 * Listings will be seeded with reviews corresponding to individual homes
 * Logged in users will be able to leave reviews
+7. **Production README (12-21-18)
