@@ -2,7 +2,7 @@ Welcome to the VacationBnB wiki!
 
 # VacationBnB Proposal
 
-[Live Link]
+[Live Link](live-link)
 
 + [MVP List](https://github.com/TedWildenradt/VacationBnB/wiki/MVP-List)
 + [Schema](https://github.com/TedWildenradt/VacationBnB/wiki/Database-Schema)
