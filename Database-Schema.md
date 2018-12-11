@@ -10,6 +10,7 @@ column name     | data type | details
 `create_at`       | datetime	| not null
 `updated_at`      | datetime  | not null
 ---
+* index on `email, unique: true`
 
 
 ## `reviews`
