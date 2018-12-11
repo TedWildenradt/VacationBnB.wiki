@@ -9,7 +9,6 @@ column name     | data type | details
 `lname`           | string	  | not null
 `create_at`       | datetime	| not null
 `updated_at`      | datetime  | not null
-`image_url`       | string    | default
 ---
 
 
@@ -17,9 +16,9 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`home_id`       | string    | not null, indexed
+`home_id`       | integer    | not null, indexed
 `rating`        | integer   | not null
-`user_id`       | string    | not null, indexed
+`user_id`       | integer    | not null, indexed
 `body`          | string    | not null
 `create_at`     | datetime	| not null
 `updated_at`    | datetime  | not null
@@ -29,9 +28,9 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`home_id`       | string    | not null, indexed
+`home_id`       | integer    | not null, indexed
 `num_guests`    | string    | not null
-`user_id`       | string    | not null, indexed
+`user_id`       | integer    | not null, indexed
 `start`         | datetime  | not null
 `end`           | datetime  | not null
 `create_at`     | datetime  | not null
@@ -43,9 +42,9 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`owner_id`      | string    | not null, indexed
-`num_guests`    | string    | not null
-`price`         | string    | not null
+`owner_id`      | integer    | not null, indexed
+`num_guests`    | integer    | not null
+`price`         | integer    | not null
 `city`          | string    | not null, indexed
 `state`         | string    | not null
 `zip`           | integer   | not null
@@ -62,6 +61,5 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`home_id`       | string    | not null, indexed
-`image_url`     | string    | default
+`home_id`       | integer    | not null, indexed
 ---
