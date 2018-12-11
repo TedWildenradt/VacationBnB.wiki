@@ -24,6 +24,8 @@ column name     | data type | details
 `create_at`     | datetime	| not null
 `updated_at`    | datetime  | not null
 ---
+* index on `home_id`
+* index on `user_id`
 
 ## `bookings`
 column name     | data type | details
@@ -38,6 +40,7 @@ column name     | data type | details
 `updated_at`    | datetime  | not null
 `total_cost`    | integewr  | not null
 ---
+* index on `home_id`
 
 ## `homes`
 column name     | data type | details
@@ -57,6 +60,7 @@ column name     | data type | details
 `create_at`     | datetime  | not null
 `updated_at`    | datetime  | not null
 ---
+* index on `owner_id`
 
 ## `photos`
 column name     | data type | details
@@ -64,3 +68,4 @@ column name     | data type | details
 `id`            | integer   | not null, primary key
 `home_id`       | integer    | not null, indexed
 ---
+* index on `home_id`
