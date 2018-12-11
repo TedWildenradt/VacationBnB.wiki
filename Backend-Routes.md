@@ -24,7 +24,6 @@
 
 ***
 ### Bookings
-* GET /api/bookings - return bookings
 * POST /api/homes/:id/bookings - book a home
 * PATCH /api/bookings/:id - edit a booking
 * DELETE /api/bookings/:id - delete a booking
