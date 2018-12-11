@@ -9,9 +9,11 @@ VacationBnB, an AirBnB clone, is an application for short-term rentals of local 
 * All available homes can be viewed. Homes will be seeded with data and photos
 4. **Search (12/17/18)**
 * Users will be able to search homes by location, availability, and preferences like number of bedrooms.
+* Searchable map
 5. **Bookings (12/19/18)**
-* Users can make bookings.
+* Users can make bookings and view their bookings
 * Users will not be able to make an unavailable booking
+* Users can edit and delete bookings
 6. **Reviews (12/20/18)**
 * Listings will be seeded with reviews corresponding to individual homes
 * Logged in users will be able to leave reviews
