@@ -29,16 +29,12 @@
         id: 11,
         fname: "Sterling",
         lname: "Archer",
-        passwordDigest: "asynclf324135kjasoighqew",
-        sessionToken: "123eiwf0032",
         email: "numberonespy@isis.net"        
       },
       25: {
         id: 25,
         fname: "Ron",
-        lanme: "Burgandy",
-        passwordDigest: "asynclfkjasoighqew",
-        sessionToken: "123eiadsfwf0032",
+        lname: "Burgandy",
         email: "ilovesandiego@hotmail.com"
         
       }
