@@ -17,13 +17,15 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`home_id`       | integer    | not null, indexed
+`home_id`       | integer    | not null, indexed, foreign key
 `rating`        | integer   | not null
-`user_id`       | integer    | not null, indexed
+`user_id`       | integer    | not null, indexed, foreign key
 `body`          | string    | not null
 `create_at`     | datetime	| not null
 `updated_at`    | datetime  | not null
 ---
+* `home_id` references `homes`
+* `user_id` references `users`
 * index on `home_id`
 * index on `user_id`
 
@@ -31,22 +33,25 @@ column name     | data type | details
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`home_id`       | integer    | not null, indexed
+`home_id`       | integer    | not null, indexed, foreign key
 `num_guests`    | string    | not null
-`user_id`       | integer    | not null, indexed
+`user_id`       | integer    | not null, indexed, foreign key
 `start`         | datetime  | not null
 `end`           | datetime  | not null
 `create_at`     | datetime  | not null
 `updated_at`    | datetime  | not null
 `total_cost`    | integewr  | not null
 ---
+* `home_id` references `homes`
+* `user_id` references `users`
 * index on `home_id`
+* index on `user_id`
 
 ## `homes`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`owner_id`      | integer    | not null, indexed
+`owner_id`      | integer    | not null, indexed, foreign key
 `num_guests`    | integer    | not null
 `price`         | integer    | not null
 `city`          | string    | not null, indexed
@@ -62,11 +67,13 @@ column name     | data type | details
 ---
 * `owner_id` references `users`
 * index on `owner_id`
+* index on `city`
 
 ## `photos`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`            | integer   | not null, primary key
-`home_id`       | integer    | not null, indexed
+`home_id`       | integer    | not null, indexed, foreign key
 ---
+* `home_id` references `homes`
 * index on `home_id`
